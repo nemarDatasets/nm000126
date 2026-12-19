@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Wang2016 – SSVEP Wang 2016 dataset",
-  "description": "A benchmark SSVEP-based brain-computer interface dataset with 64-channel EEG recorded from 35 healthy participants (34 listed in the metadata) who gazed at 40 flickering characters. Targets were coded by joint frequency and phase modulation (8-15.8 Hz in 0.2 Hz steps). Each participant completed 6 blocks of 40 trials with 5 s stimulation. Epochs were downsampled to 250 Hz and distributed as a BIDS derivative.",
-  "methods_description": "EEG was recorded with a Synamps2 system (Neuroscan) at 1000 Hz with a 0.15-200 Hz passband and a 50 Hz notch filter, using 64 scalp electrodes with a vertex reference and impedances below 10 kOhm. Stimuli were presented on a 23.6-inch LCD at 60 Hz using sampled sinusoidal stimulation in a 5x8 matrix. Each 6 s trial had a 0.5 s cue, 5 s flicker and 0.5 s blank. Continuous data were epoched around stimulus onsets and downsampled to 250 Hz with no digital filtering.",
+  "description": "A benchmark SSVEP-based brain-computer interface dataset with 64-channel EEG recorded from healthy participants who gazed at 40 flickering targets in a speller matrix. Targets were coded by joint frequency and phase modulation (8-15.8 Hz in 0.2 Hz steps). Each subject completed 6 blocks of 40 cued trials. The data are provided as epochs downsampled to 250 Hz and reformatted to BIDS.",
+  "methods_description": "EEG was recorded with a Synamps2 system (Neuroscan) at 1000 Hz, with a 0.15-200 Hz passband and a 50 Hz notch filter. Sixty-four scalp channels were used, with Cz as reference and impedances below 10 kOhm. Each 6 s trial had a 0.5 s cue, 5 s of flicker stimulation and 0.5 s of blank screen. Stimuli were presented on a 23.6-inch LCD monitor at 60 Hz with sampled sinusoidal stimulation. Continuous data were segmented into epochs around stimulus onset and downsampled to 250 Hz.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -17,23 +17,19 @@
       "term": "EEG"
     },
     {
-      "term": "Brain-Computer Interfaces",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D062207"
-    },
-    {
-      "term": "Electroencephalography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
-    },
-    {
-      "term": "steady-state visual evoked potential"
-    },
-    {
       "term": "SSVEP"
     },
     {
+      "term": "brain-computer interface"
+    },
+    {
       "term": "joint frequency and phase modulation"
+    },
+    {
+      "term": "visual evoked potentials"
+    },
+    {
+      "term": "BCI speller"
     }
   ],
   "related_identifiers": [
@@ -82,7 +78,7 @@
     "eeg"
   ],
   "sizes": [
-    "6.48 GB (70 files)"
+    "6.67 GB (72 files)"
   ],
   "formats": [
     ".html",
@@ -94,5 +90,5 @@
     ".yaml",
     ".yml"
   ],
-  "source_hash": "16857cc1228163e256080ba1f1f6be382c4fe1f8475cd23de60fc39a721d0375"
+  "source_hash": "17cdd4dd1238601de43e4aef41dfac4bd4b452c7b1664bde009ca163e0f87436"
 }
